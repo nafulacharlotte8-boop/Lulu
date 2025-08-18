@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Infinity Quest Labs</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-bg: #f8f9fa;
+            --card-bg: rgba(255, 255, 255, 0.85);
+            --text-dark: #2d3436;
+            --text-light: #f8f9fa;
+            --shadow: 0 8px 32px rgba(31, 38, 135, 0.1);
+            --border-radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--primary-bg);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 2rem;
+            color: var(--text-dark);
+            background-image: radial-gradient(circle at 10% 20%, rgba(214, 228, 255, 0.5) 0%, rgba(255, 255, 255, 0.5) 90%);
+        }
+
+        h1 {
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 2.5rem;
+            background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-align: center;
+        }
+
+        .social-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .social-card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 1.25rem 1.5rem;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--text-light);
+            transition: var(--transition);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            background: var(--card-bg);
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .social-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--bg-color);
+            z-index: -1;
+            opacity: 0.9;
+        }
+
+        .social-card i {
+            font-size: 1.4rem;
+            transition: var(--transition);
+        }
+
+        .social-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(31, 38, 135, 0.15);
+        }
+
+        .social-card:hover i {
+            transform: scale(1.2);
+        }
+
+        /* Platform-specific colors */
+        .tiktok { --bg-color: linear-gradient(45deg, #25F4EE, #FE2C55, #000000); }
+        .instagram { --bg-color: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+        .youtube { --bg-color: linear-gradient(45deg, #FF0000, #FF3333); }
+        .facebook { --bg-color: linear-gradient(45deg, #1877F2, #0A5AC2); }
+        .whatsapp { --bg-color: linear-gradient(45deg, #25D366, #128C7E); }
+        .email { --bg-color: linear-gradient(45deg, #EA4335, #D44638); }
+        .phone { --bg-color: linear-gradient(45deg, #6e45e2, #88d3ce); }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .social-container {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+
+        /* Animation for subtle floating effect */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .social-container:hover .social-card {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .social-container .social-card:nth-child(1) { animation-delay: 0.1s; }
+        .social-container .social-card:nth-child(2) { animation-delay: 0.2s; }
+        .social-container .social-card:nth-child(3) { animation-delay: 0.3s; }
+        .social-container .social-card:nth-child(4) { animation-delay: 0.4s; }
+        .social-container .social-card:nth-child(5) { animation-delay: 0.5s; }
+        .social-container .social-card:nth-child(6) { animation-delay: 0.6s; }
+        .social-container .social-card:nth-child(7) { animation-delay: 0.7s; }
+        .social-container .social-card:nth-child(8) { animation-delay: 0.8s; }
+    </style>
+</head>
+<body>
+    <h1>Connect With Us</h1>
+    <div class="social-container">
+        <a class="social-card tiktok" href="https://www.tiktok.com/@infinityquestlabs5">
+            <i class="fab fa-tiktok"></i> TikTok
+        </a>
+        <a class="social-card instagram" href="https://www.instagram.com/infinityquestlabs/">
+            <i class="fab fa-instagram"></i> Instagram
+        </a>
+        <a class="social-card youtube" href="https://youtube.com/@infinityquestlabs?si=DUTSP1enY4uz2Ris">
+            <i class="fab fa-youtube"></i> YouTube
+        </a>
+        <a class="social-card facebook" href="https://www.facebook.com/share/p/19UCbVnkjK/">
+            <i class="fab fa-facebook-f"></i> Facebook
+        </a>
+        <a class="social-card whatsapp" href="https://chat.whatsapp.com/KZVR78TtEXJ3s?mode=ac_t">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a class="social-card email" href="mailto:infinityquestlabs@gmail.com">
+            <i class="fas fa-envelope"></i> Email Us
+        </a>
+        <a class="social-card phone" href="tel:+254720060752">
+            <i class="fas fa-phone-alt"></i> +254 720060752
+        </a>
+        <a class="social-card phone" href="tel:+254715403079">
+            <i class="fas fa-phone-alt"></i> +254 715403079
+        </a>
+    </div>
+</body>
+</html>
